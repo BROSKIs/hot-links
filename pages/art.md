@@ -20,10 +20,10 @@ A wikipedia article about the Mona Lisa
 
 A Tech/House mix I enjoy made by my cousin CJ!
 
-## [Tech/House mix](https://soundcloud.com/ceejay-31/technohouse-mix?si=99f71c4d38bf40df8b41bb5129f3aa08&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing)
-[Archived Link](https://web.archive.org/web/20241107223146/https://soundcloud.com/ceejay-31/technohouse-mix?si=99f71c4d38bf40df8b41bb5129f3aa08)
+## [Koi Watercolors](https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
+[Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
-A Tech/House mix I enjoy made by my cousin CJ!
+A travel watercolor kit that I enjoy using.
 
 ## [Starry Night](https://en.wikipedia.org/wiki/The_Starry_Night#/media/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg)
 [Archived Link](https://web.archive.org/web/20260302092442/https://en.wikipedia.org/wiki/The_Starry_Night#/media/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg)
